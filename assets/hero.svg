@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Angel Flores. Software local-first en Rust. Fundador de Alpyr.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171c23"/>
+      <stop offset="100%" stop-color="#0a0d11"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#2b3342"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#dots)" opacity="0.5"/>
+  <rect x="0" y="0" width="6" height="280" fill="url(#bar)"/>
+
+  <text x="72" y="100" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#e8eeff" letter-spacing="-1.5">Angel Flores</text>
+  <text x="74" y="134" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8892ab" letter-spacing="0.3">José Ángel Serrano Gándara</text>
+
+  <rect x="74" y="156" width="64" height="3" rx="1.5" fill="#7aa2f7"/>
+
+  <text x="74" y="198" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#c3ccdf">
+    Software <tspan fill="#7aa2f7" font-weight="600">local-first</tspan> en Rust.
+  </text>
+  <text x="74" y="230" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#c3ccdf">
+    Sin cuentas, sin telemetría, sin nube obligatoria.
+  </text>
+
+  <g transform="translate(846,74)">
+    <rect width="282" height="132" rx="16" fill="#0d1116" stroke="#242c3a" stroke-width="1.5"/>
+    <circle cx="28" cy="30" r="5" fill="#7aa2f7"/>
+    <text x="44" y="36" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e8eeff" letter-spacing="2">ALPYR</text>
+    <text x="28" y="72" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8892ab">productos GPL/AGPL</text>
+    <text x="28" y="94" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8892ab">infraestructura self-hosted</text>
+    <text x="28" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7aa2f7">git.alpyr.net</text>
+  </g>
+</svg>

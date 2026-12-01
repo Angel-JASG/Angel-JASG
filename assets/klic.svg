@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="404" viewBox="0 0 900 404" role="img" aria-label="Interfaz de klic: autoclicker de terminal con atajo global F6">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2029"/>
+      <stop offset="100%" stop-color="#12171d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="404" rx="12" fill="url(#win)" stroke="#2a3341" stroke-width="1.5"/>
+  <path d="M0 12a12 12 0 0 1 12-12h876a12 12 0 0 1 12 12v30H0z" fill="#212a35"/>
+  <circle cx="24" cy="21" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="21" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="21" r="5" fill="#27c93f"/>
+  <text x="450" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7a869c">klic — ~/klic</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" xml:space="preserve">
+    <text x="34" y="82" fill="#c3ccdf">
+      <tspan fill="#7aa2f7" font-weight="700">klic</tspan><tspan fill="#4a5366">  0.1.0</tspan><tspan x="812" text-anchor="end" fill="#7a869c">○ parado</tspan>
+    </text>
+    <line x1="34" y1="96" x2="866" y2="96" stroke="#2a3341" stroke-width="1"/>
+
+    <text x="34" y="128">
+      <tspan fill="#9ece6a" font-weight="700">  ▶  Empezar</tspan><tspan x="866" text-anchor="end" fill="#7a869c">[ espacio ]</tspan>
+    </text>
+    <text x="34" y="152" fill="#7aa2f7">   F6 arranca o para · Mayús+F6 siempre para, desde cualquier aplicación</text>
+
+    <text x="34" y="196"><tspan fill="#7a869c">intervalo </tspan><tspan fill="#c3ccdf">50 ms</tspan><tspan fill="#4a5366">  20.0 cps</tspan></text>
+    <text x="34" y="220"><tspan fill="#7a869c">botón     </tspan><tspan fill="#c3ccdf">izquierdo</tspan><tspan fill="#4a5366">  b</tspan></text>
+    <text x="34" y="244"><tspan fill="#7a869c">jitter    </tspan><tspan fill="#c3ccdf">desactivado</tspan><tspan fill="#4a5366">  j</tspan></text>
+    <text x="34" y="268"><tspan fill="#7a869c">límite    </tspan><tspan fill="#c3ccdf">sin límite</tspan><tspan fill="#4a5366">  l</tspan></text>
+
+    <text x="34" y="312"><tspan fill="#7a869c">clics  </tspan><tspan fill="#7aa2f7" font-weight="700">0</tspan><tspan fill="#7a869c">      cps  </tspan><tspan fill="#c3ccdf">0.0</tspan></text>
+
+    <line x1="34" y1="338" x2="866" y2="338" stroke="#2a3341" stroke-width="1"/>
+    <text x="34" y="360"><tspan fill="#7aa2f7"> espacio </tspan><tspan fill="#7a869c"> empezar   </tspan><tspan fill="#7aa2f7"> ↑↓ </tspan><tspan fill="#7a869c"> ±10 ms   </tspan><tspan fill="#7aa2f7"> b </tspan><tspan fill="#7a869c"> botón   </tspan><tspan fill="#7aa2f7"> esc </tspan><tspan fill="#7a869c"> parar   </tspan><tspan fill="#7aa2f7"> q </tspan><tspan fill="#7a869c"> salir</tspan></text>
+    <text x="34" y="384" fill="#7a869c">listo. espacio para empezar</text>
+  </g>
+</svg>
